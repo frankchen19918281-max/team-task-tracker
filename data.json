@@ -438,7 +438,10 @@
       "hoursPerDay": 8,
       "status": "doing",
       "priority": "normal",
-      "note": "概念方案设计"
+      "note": "概念方案设计",
+      "dailyHours": {
+        "2026-12-14": 6
+      }
     }
   ],
   "erpProjects": [

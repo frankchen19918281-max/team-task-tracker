@@ -442,6 +442,21 @@
       "dailyHours": {
         "2026-12-14": 6
       }
+    },
+    {
+      "id": "t_1797327103906",
+      "project": "包头市三北工程退化湿地修复设计项目",
+      "projectCode": "XM20251201156",
+      "title": "开展项目设计",
+      "memberId": "m1",
+      "collaborators": [],
+      "source": "self",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hoursPerDay": 2,
+      "status": "todo",
+      "priority": "normal",
+      "note": "项目变更材料"
     }
   ],
   "erpProjects": [

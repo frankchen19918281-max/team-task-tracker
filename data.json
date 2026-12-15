@@ -457,6 +457,21 @@
       "status": "todo",
       "priority": "normal",
       "note": "项目变更材料"
+    },
+    {
+      "id": "t_1797327121569",
+      "project": "湖北石首麋鹿国家级自然保护区2025年中央财政湿地保护与恢复项目实施方案",
+      "projectCode": "XM2025030327",
+      "title": "项目后续服务",
+      "memberId": "m1",
+      "collaborators": [],
+      "source": "self",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hoursPerDay": 2,
+      "status": "done",
+      "priority": "normal",
+      "note": "项目变更材料"
     }
   ],
   "erpProjects": [

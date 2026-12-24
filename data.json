@@ -518,6 +518,21 @@
       "status": "todo",
       "priority": "normal",
       "note": "cad图纸绘制"
+    },
+    {
+      "id": "t_1798078852101",
+      "project": "腾讯深圳总部项目DY01-01街坊小微湿地专项设计服务",
+      "projectCode": "XM20260928250",
+      "title": "概念方案设计",
+      "memberId": "m1",
+      "collaborators": [],
+      "source": "self",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hoursPerDay": 4,
+      "status": "todo",
+      "priority": "normal",
+      "note": ""
     }
   ],
   "erpProjects": [

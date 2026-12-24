@@ -473,6 +473,21 @@
       "status": "done",
       "priority": "normal",
       "note": "项目变更材料"
+    },
+    {
+      "id": "t_1798078775256",
+      "project": "沙家浜湿地公园保护修复与管理项目实施方案",
+      "projectCode": "XM20250813110",
+      "title": "鸟类栖息地项目设计",
+      "memberId": "m1",
+      "collaborators": [],
+      "source": "self",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hoursPerDay": 4,
+      "status": "todo",
+      "priority": "normal",
+      "note": "cad图纸绘制"
     }
   ],
   "erpProjects": [

@@ -503,6 +503,21 @@
       "status": "todo",
       "priority": "normal",
       "note": "赛汗塔拉生态修复；项目变更材料"
+    },
+    {
+      "id": "t_1798078830351",
+      "project": "沙家浜湿地公园保护修复与管理项目实施方案",
+      "projectCode": "XM20250813110",
+      "title": "鸟类栖息地项目设计",
+      "memberId": "m1",
+      "collaborators": [],
+      "source": "self",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hoursPerDay": 2,
+      "status": "todo",
+      "priority": "normal",
+      "note": "cad图纸绘制"
     }
   ],
   "erpProjects": [
